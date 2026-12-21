@@ -110,7 +110,7 @@ fun ThemeOption(
                 } else {
                     MaterialTheme.colorScheme.surface
                 },
-                shape = RoundedCornerShape(12.dp)
+                shape = MaterialTheme.shapes.small
             )
             .selectable(
                 selected = selected,
